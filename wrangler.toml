@@ -1,0 +1,7 @@
+name = "mcx"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "S"
+id = "b0615a7b5c9d4ca5a66bcf3dd9960274"
